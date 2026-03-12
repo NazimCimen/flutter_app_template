@@ -1,0 +1,3 @@
+-- add ur emailRedirectTo in supabase project settings and configure it in auth service file.
+-- add ur google client id in google sign in configuration.
+-- add ur supabase url and anon key in app_init.dart file.
