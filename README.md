@@ -1,4 +1,4 @@
-# Flutter Premium Template
+# Flutter App Template
 
 A professional, scalable, and modern starter template for Flutter applications built with industry-standard patterns.
 
