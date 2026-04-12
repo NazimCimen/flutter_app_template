@@ -4,7 +4,6 @@ import 'package:flutter_template/data/repository/url_repository.dart';
 import 'package:flutter_template/data/repository/user_repository.dart';
 import 'package:flutter_template/feature/auth/bloc/auth_cubit.dart';
 import 'package:flutter_template/feature/layout/cubit/app_layout_cubit.dart';
-import 'package:flutter_template/feature/layout/cubit/app_notification_cubit.dart';
 import 'package:get_it/get_it.dart';
 import 'package:google_sign_in/google_sign_in.dart';
 import 'package:internet_connection_checker/internet_connection_checker.dart';
@@ -45,9 +44,6 @@ extension CoreDIModule on GetIt {
       () => NotificationPermissionServiceImpl(notificationService: get<LocalNotificationService>()),
     );
 
-    registerFactory<AppNotificationCubit>(
-      () => AppNotificationCubit(sharedPreferences: get<SharedPreferences>()),
-    );
     registerFactory<AppLayoutCubit>(() => AppLayoutCubit());
     registerLazySingleton<UrlService>(() => UrlServiceImpl());
 

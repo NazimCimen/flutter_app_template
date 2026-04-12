@@ -15,12 +15,6 @@ class AppLayout extends StatefulWidget {
 
 class _AppLayoutState extends State<AppLayout> with AppLayoutMixin {
   @override
-  void initState() {
-    super.initState();
-    initPages();
-  }
-
-  @override
   Widget build(BuildContext context) {
     return BlocProvider(
       create: (context) => getIt<AppLayoutCubit>(),

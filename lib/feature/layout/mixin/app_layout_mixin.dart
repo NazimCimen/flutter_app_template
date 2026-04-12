@@ -1,7 +1,13 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_template/feature/layout/view/app_layout.dart';
 
-mixin AppLayoutMixin {
+mixin AppLayoutMixin on State<AppLayout> {
   late final List<Widget> pages;
+  @override
+  void initState() {
+    super.initState();
+    initPages();
+  }
 
   void initPages() {
     pages = [
